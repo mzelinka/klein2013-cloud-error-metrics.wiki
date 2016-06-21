@@ -8,6 +8,7 @@ This is a set of scalar measures of model fidelity in simulating clouds, where t
 * E_SWCP measures the impacts of E_CP on top-of-atmosphere shortwave radiation.
 * E_LWCP measures the impacts of E_CP on top-of-atmosphere longwave radiation.
 
+![](https://github.com/mzelinka/klein2013-cloud-error-metrics/blob/master/images/Z12_metrics_v7.png)
 Greater fidelity with respect to ISCCP observations is represented by lower E values.
 
 # Details
